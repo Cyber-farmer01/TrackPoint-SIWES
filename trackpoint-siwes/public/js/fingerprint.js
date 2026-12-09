@@ -1,0 +1,1 @@
+const Fingerprint={async verify(){return new Promise(resolve=>setTimeout(()=>resolve({verified:true,method:"demo"}),900))},async register(){return new Promise(resolve=>setTimeout(()=>resolve({registered:true}),900))}};

@@ -1,0 +1,1 @@
+const TPApi={async request(path,options={}){try{const r=await fetch("/api"+path,{headers:{"Content-Type":"application/json"},...options});if(!r.ok)throw new Error("API unavailable");return await r.json()}catch(e){return {demo:true,message:"Using local demonstration data"}}}};

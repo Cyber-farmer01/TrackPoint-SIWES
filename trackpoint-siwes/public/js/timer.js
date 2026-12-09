@@ -1,0 +1,1 @@
+const TPTimer={format(ms){const n=Math.max(0,Math.floor(ms/1000));return [Math.floor(n/3600),Math.floor(n%3600/60),n%60].map(x=>String(x).padStart(2,"0")).join(":")},remaining(end){return Math.max(0,new Date(end).getTime()-Date.now())}};
